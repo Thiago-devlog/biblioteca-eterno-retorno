@@ -16,8 +16,8 @@ Plataforma de preservação cultural e leitor imersivo da literatura clássica u
 
 <br/>
 
-<!-- Animação real em GIF do Hero com efeito Parallax suave dos personagens -->
-<img src="docs/images/hero-animation.gif" alt="Animação dos personagens no Hero Banner" width="100%" style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" />
+
+
 
 </div>
 
